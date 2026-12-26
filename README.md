@@ -1,8 +1,15 @@
-Hi there! I'm Marah 
+# Hi, I'm Marah 👋
 
-Senior Computer Science student graduating this semester, passionate about Data Analysis and SQL. I have a strong foundation in programming, algorithms, and data visualization, with hands-on experience working with data using Python, SQL, Power BI, and Excel.
+Computer Science graduate (Arab Open University, 2026) based in Riyadh, interested in data analysis, software development and AI.
 
-🛠️ Skills
-Core: SQL, Python, Algorithms & Data Structures
-Data & Analytics: Power BI, Excel, Pandas, NumPy
-Focus Areas: Data Analysis, Data Visualization, Natural Language Processing (NLP)
+## Skills
+- **Languages:** Python, SQL, Java, JavaScript
+- **Core:** Algorithms & Data Structures
+- **Data & Analytics:** Power BI, Excel, Data Cleaning
+- **AI & Backend:** PyTorch, Sentence-Transformers, FastAPI, SQLite
+
+## Projects
+- **[AI-Resume-Analyzer](https://github.com/Marah2345/AI-Resume-Analyzer)**: graduation project, an AI recruitment platform that ranks candidates.
+- **[Rafeeq-App](https://github.com/Marah2345/Rafeeq-App)**: voice companion for elderly users in Saudi Arabia. (اكتبي هنا دورك)
+- **[Superstore Sales Analysis](https://github.com/Marah2345/superstore-sql-analysis)**: SQL and Power BI dashboard on retail sales data.
+- **[HR Attrition Dashboard](https://github.com/Marah2345/hr-attrition-dashboard)**: Power BI dashboard on employee attrition.
