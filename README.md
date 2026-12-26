@@ -10,6 +10,9 @@ Computer Science graduate (Arab Open University, 2026) based in Riyadh, interest
 
 ## Projects
 - **[AI-Resume-Analyzer](https://github.com/Marah2345/AI-Resume-Analyzer)**: graduation project, an AI recruitment platform that ranks candidates.
-- **[Rafeeq-App](https://github.com/Marah2345/Rafeeq-App)**: voice companion for elderly users in Saudi Arabia. (اكتبي هنا دورك)
+- **[Rafeeq-App](https://github.com/Marah2345/Rafeeq-App)**: team project, a voice companion app for elderly users in Saudi Arabia. I contributed to UX design and requirements analysis.
 - **[Superstore Sales Analysis](https://github.com/Marah2345/superstore-sql-analysis)**: SQL and Power BI dashboard on retail sales data.
 - **[HR Attrition Dashboard](https://github.com/Marah2345/hr-attrition-dashboard)**: Power BI dashboard on employee attrition.
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/marah-almutairi-b19648270/)
